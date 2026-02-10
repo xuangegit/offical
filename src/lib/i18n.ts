@@ -69,10 +69,19 @@ export const getLocaleFromPathname = (pathname: string): Locale => {
 export const getPathWithoutLocale = (pathname: string): string => {
   // Remove locale prefix if present
   for (const locale of locales) {
-    if (pathname.startsWith(`/${locale}/`)) {
-      return pathname.substring(locale.length + 2) || '/';
-    } else if (pathname === `/${locale}`) {
-      return '/';
+    if (locale === 'en') {
+      // Special handling for English locale with /en prefix
+      if (pathname.startsWith('/en/')) {
+        return pathname.substring(3) || '/';  // 从索引3开始，保留 '/'
+      } else if (pathname === '/en') {
+        return '/';
+      }
+    } else {
+      if (pathname.startsWith(`/${locale}/`)) {
+        return pathname.substring(locale.length + 1) || '/';  // 保留路径开头的 '/'
+      } else if (pathname === `/${locale}`) {
+        return '/';
+      }
     }
   }
   
@@ -81,9 +90,17 @@ export const getPathWithoutLocale = (pathname: string): string => {
 
 // Helper function to add locale prefix to path
 export const getPathWithLocale = (pathname: string, locale: Locale): string => {
-  // If locale is default, return path as is
+  // If locale is default (en), only add prefix if we're in the /en route
   if (locale === 'en') {
-    return pathname;
+    // Check if the pathname already starts with /en
+    if (pathname.startsWith('/en')) {
+      return pathname;
+    }
+    // If not starting with /en but locale is en, add /en prefix
+    if (pathname === '/') {
+      return '/en';
+    }
+    return `/en${pathname}`;
   }
   
   // If path is root, return locale path
