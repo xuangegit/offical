@@ -1,65 +1,137 @@
-import Image from "next/image";
+import HeroSection from "@/components/HeroSection";
+import ProductCard from "@/components/ProductCard";
+import Testimonial from "@/components/Testimonial";
+import QuoteCalculator from "@/components/QuoteCalculator";
+import { getTranslation } from '@/lib/i18n';
 
 export default function Home() {
+  // In a real app, we would get the locale from the URL or context
+  // For now, we'll default to English
+  const locale = 'en';
+  const t = getTranslation(locale);
+  
+  const products = [
+    {
+      title: "Health Insurance",
+      description: "Comprehensive health coverage for you and your family with flexible plans.",
+      icon: "🏥",
+      link: "/products#health",
+      translationKey: "health"
+    },
+    {
+      title: "Auto Insurance",
+      description: "Protect your vehicle with competitive rates and 24/7 roadside assistance.",
+      icon: "🚗",
+      link: "/products#auto",
+      translationKey: "auto"
+    },
+    {
+      title: "Home Insurance",
+      description: "Safeguard your home and belongings with customizable coverage options.",
+      icon: "🏠",
+      link: "/products#home",
+      translationKey: "home"
+    },
+    {
+      title: "Life Insurance",
+      description: "Secure your family's financial future with our term and whole life policies.",
+      icon: "💼",
+      link: "/products#life",
+      translationKey: "life"
+    },
+  ];
+
+  const testimonials = [
+    {
+      name: "Sarah Johnson",
+      role: "Customer",
+      company: "Insuremo",
+      content: "The process was so simple and quick. I got my health insurance quote in minutes and the coverage is exactly what I needed.",
+      avatar: "https://randomuser.me/api/portraits/women/32.jpg",
+    },
+    {
+      name: "Michael Chen",
+      role: "Business Owner",
+      company: "TechStart Inc.",
+      content: "As a small business owner, finding affordable group insurance was challenging until I found Insuremo. Their team helped me save 30% on our premiums.",
+      avatar: "https://randomuser.me/api/portraits/men/54.jpg",
+    },
+    {
+      name: "Emily Rodriguez",
+      role: "Homeowner",
+      company: "",
+      content: "After comparing multiple insurers, Insuremo offered the best value for our home insurance. The claims process was smooth when we had our incident.",
+      avatar: "https://randomuser.me/api/portraits/women/68.jpg",
+    },
+  ];
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="container mx-auto px-4 sm:px-6">
+      <HeroSection locale={locale} />
+      
+      {/* Products Section */}
+      <section className="py-16">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">{t('products.title')}</h2>
+          <p className="text-gray-600 max-w-2xl mx-auto">
+            {t('products.subtitle')}
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {products.map((product, index) => (
+            <ProductCard
+              key={index}
+              title={product.title}
+              description={product.description}
+              icon={product.icon}
+              link={product.link}
+              translationKey={product.translationKey}
+              locale={locale}
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          ))}
         </div>
-      </main>
+      </section>
+      
+      {/* Quote Calculator Section */}
+      <section className="py-16 bg-gray-50 rounded-lg">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">{t('calculator.title')}</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              {t('calculator.description')}
+            </p>
+          </div>
+          
+          <div className="bg-white rounded-lg shadow-md p-8">
+            <QuoteCalculator locale={locale} />
+          </div>
+        </div>
+      </section>
+      
+      {/* Testimonials Section */}
+      <section className="py-16">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">{t('testimonials.title')}</h2>
+          <p className="text-gray-600 max-w-2xl mx-auto">
+            {t('testimonials.subtitle')}
+          </p>
+        </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {testimonials.map((testimonial, index) => (
+            <Testimonial
+              key={index}
+              name={testimonial.name}
+              role={testimonial.role}
+              company={testimonial.company}
+              content={testimonial.content}
+              avatar={testimonial.avatar}
+              locale={locale}
+            />
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

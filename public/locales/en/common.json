@@ -1,0 +1,198 @@
+{
+  "header": {
+    "logo": "Insuremo",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "getQuote": "Get a Quote",
+    "language": "Language"
+  },
+  "footer": {
+    "companyInfo": "Providing modern insurance solutions for your life, home, and future.",
+    "quickLinks": "Quick Links",
+    "products": "Products",
+    "healthInsurance": "Health Insurance",
+    "autoInsurance": "Auto Insurance",
+    "homeInsurance": "Home Insurance",
+    "lifeInsurance": "Life Insurance",
+    "contactUs": "Contact Us",
+    "address": "123 Insurance St, New York, NY 10001",
+    "phone": "+1 (555) 123-4567",
+    "email": "info@insuremo.com",
+    "copyright": "© {{year}} Insuremo. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
+  },
+  "hero": {
+    "title": "Modern Insurance, Simplified",
+    "subtitle": "Protect your life, home, and future with tailored insurance plans designed for your needs.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "products": {
+    "title": "Our Insurance Products",
+    "subtitle": "Comprehensive coverage options designed to protect what matters most to you.",
+    "needHelp": "Need Help Choosing?",
+    "expertHelp": "Our insurance experts are ready to help you find the perfect coverage for your needs.",
+    "talkToExpert": "Talk to an Expert",
+    "comparePlans": "Compare Plans",
+    "learnMore": "Learn more",
+    "health": {
+      "title": "Health Insurance",
+      "description": "Comprehensive health coverage for you and your family with flexible plans."
+    },
+    "auto": {
+      "title": "Auto Insurance",
+      "description": "Protect your vehicle with competitive rates and 24/7 roadside assistance."
+    },
+    "home": {
+      "title": "Home Insurance",
+      "description": "Safeguard your home and belongings with customizable coverage options."
+    },
+    "life": {
+      "title": "Life Insurance",
+      "description": "Secure your family's financial future with our term and whole life policies."
+    },
+    "travel": {
+      "title": "Travel Insurance",
+      "description": "Protect your adventures with coverage for trip cancellations, medical emergencies, lost luggage, and travel delays."
+    },
+    "business": {
+      "title": "Business Insurance",
+      "description": "Comprehensive coverage for your business including general liability, professional liability, property insurance, and workers' compensation."
+    }
+  },
+  "calculator": {
+    "title": "Get Your Instant Quote",
+    "description": "Calculate your personalized insurance premium in seconds with our easy-to-use tool.",
+    "age": "Your Age",
+    "insuranceType": "Insurance Type",
+    "health": "Health Insurance",
+    "auto": "Auto Insurance",
+    "home": "Home Insurance",
+    "coverageLevel": "Coverage Level",
+    "basic": "Basic Coverage",
+    "premium": "Premium Coverage",
+    "calculate": "Calculate My Quote",
+    "resultTitle": "Your Estimated Monthly Premium",
+    "resultDisclaimer": "This is an estimate. Actual pricing may vary based on additional factors."
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "subtitle": "Don't just take our word for it. Hear from our satisfied customers."
+  },
+  "pages": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "About Insuremo",
+    "subtitle": "We're on a mission to make insurance simple, transparent, and accessible for everyone. Founded in 2014, we've been helping individuals and businesses protect what matters most.",
+    "stats": {
+      "years": {
+        "value": "10+",
+        "label": "Years Experience"
+      },
+      "customers": {
+        "value": "50K+",
+        "label": "Happy Customers"
+      },
+      "satisfaction": {
+        "value": "98%",
+        "label": "Claim Satisfaction"
+      },
+      "support": {
+        "value": "24/7",
+        "label": "Support Available"
+      }
+    },
+    "story": {
+      "title": "Our Story",
+      "content1": "Insuremo was founded by a group of insurance professionals who were frustrated with the complexity and lack of transparency in the traditional insurance industry. We believed there had to be a better way.",
+      "content2": "Starting with just three employees in a small office, we've grown to a team of 150+ professionals serving customers across the nation. Our commitment to innovation and customer service has earned us recognition as one of the top insurtech companies.",
+      "content3": "Today, we continue to push boundaries with AI-powered underwriting, instant claims processing, and personalized policy recommendations that adapt to our customers' changing needs."
+    },
+    "values": {
+      "title": "Our Values",
+      "subtitle": "These principles guide everything we do at Insuremo",
+      "transparency": {
+        "title": "Transparency",
+        "description": "We believe in clear, honest communication about coverage, pricing, and processes with no hidden fees or clauses."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "Leveraging technology to simplify insurance processes and provide faster, more accurate service."
+      },
+      "customerFocus": {
+        "title": "Customer Focus",
+        "description": "Putting our customers at the center of everything we do with personalized service and support."
+      },
+      "integrity": {
+        "title": "Integrity",
+        "description": "Operating with the highest ethical standards and treating our customers with respect and fairness."
+      }
+    },
+    "team": {
+      "title": "Leadership Team",
+      "subtitle": "Meet the people driving innovation at Insuremo",
+      "alex": {
+        "name": "Alex Johnson",
+        "title": "CEO & Founder",
+        "bio": "Former VP at Major Insurer with 15+ years experience transforming insurance operations"
+      },
+      "maria": {
+        "name": "Maria Garcia",
+        "title": "CTO",
+        "bio": "Tech innovator specializing in AI and machine learning applications for risk assessment"
+      },
+      "david": {
+        "name": "David Kim",
+        "title": "Head of Customer Experience",
+        "bio": "Customer advocate focused on simplifying insurance processes and improving satisfaction"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have questions about our insurance products or need assistance with a policy? Our team is here to help. Reach out to us through any of the channels below.",
+    "getInTouch": "Get In Touch",
+    "officeAddress": {
+      "title": "Office Address",
+      "content": "123 Insurance Street, Suite 100\nNew York, NY 10001"
+    },
+    "phoneNumber": {
+      "title": "Phone Number",
+      "content": "+1 (555) 123-4567\nMon-Fri, 9:00 AM - 6:00 PM EST"
+    },
+    "emailAddress": {
+      "title": "Email Address",
+      "content": "support@insuremo.com\nquotes@insuremo.com"
+    },
+    "followUs": "Follow Us",
+    "sendMessage": "Send Us a Message",
+    "fullName": "Full Name",
+    "emailAddressForm": "Email Address",
+    "subject": "Subject",
+    "message": "Message",
+    "messagePlaceholder": "Please provide details about your inquiry...",
+    "sendButton": "Send Message",
+    "thankYou": "Thank you for your message! We'll get back to you soon.",
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "quote": {
+        "question": "How quickly can I get a quote?",
+        "answer": "You can get an instant quote online in just a few minutes. For more complex policies, we'll contact you within 24 hours with a detailed proposal."
+      },
+      "apply": {
+        "question": "What information do I need to apply?",
+        "answer": "Basic information includes your personal details, the type of coverage you need, and some information about the asset being insured (vehicle, home, etc.). We'll guide you through the process step by step."
+      },
+      "claim": {
+        "question": "How do I file a claim?",
+        "answer": "You can file a claim online through our customer portal or by calling our 24/7 claims hotline at 1-800-CLAIMS-NOW. Our team will guide you through the entire process."
+      }
+    }
+  }
+}

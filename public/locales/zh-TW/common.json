@@ -1,0 +1,198 @@
+{
+  "header": {
+    "logo": "Insuremo",
+    "products": "產品",
+    "about": "關於我們",
+    "contact": "聯絡我們",
+    "getQuote": "獲取報價",
+    "language": "語言"
+  },
+  "footer": {
+    "companyInfo": "為您提供現代化的保險解決方案，保障您的生活、家庭和未來。",
+    "quickLinks": "快速連結",
+    "products": "產品",
+    "healthInsurance": "健康保險",
+    "autoInsurance": "汽車保險",
+    "homeInsurance": "房屋保險",
+    "lifeInsurance": "人壽保險",
+    "contactUs": "聯絡我們",
+    "address": "紐約市保險街123號，10001",
+    "phone": "+1 (555) 123-4567",
+    "email": "info@insuremo.com",
+    "copyright": "© {{year}} Insuremo。保留所有權利。",
+    "privacyPolicy": "隱私政策",
+    "termsOfService": "服務條款"
+  },
+  "hero": {
+    "title": "現代保險，簡單便捷",
+    "subtitle": "通過為您量身訂製的保險計劃，保護您的生活、家庭和未來。",
+    "getStarted": "開始使用",
+    "learnMore": "瞭解更多"
+  },
+  "products": {
+    "title": "我們的保險產品",
+    "subtitle": "全面的保險覆蓋選項，旨在保護您最關心的事物。",
+    "needHelp": "需要幫助選擇嗎？",
+    "expertHelp": "我們的保險專家隨時準備幫助您找到完美的保險覆蓋方案。",
+    "talkToExpert": "與專家交談",
+    "comparePlans": "比較計劃",
+    "learnMore": "瞭解更多",
+    "health": {
+      "title": "健康保險",
+      "description": "為您和您的家人提供全面的健康保障，計劃靈活多樣。"
+    },
+    "auto": {
+      "title": "汽車保險",
+      "description": "以具有競爭力的價格保護您的車輛，並享受全天候道路救援服務。"
+    },
+    "home": {
+      "title": "房屋保險",
+      "description": "透過可訂製的保險選項，保護您的房屋和財物安全。"
+    },
+    "life": {
+      "title": "人壽保險",
+      "description": "透過我們的定期和終身壽險政策，保障您家庭的財務未來。"
+    },
+    "travel": {
+      "title": "旅行保險",
+      "description": "透過行程取消、醫療緊急情況、行李遺失和旅行延誤的保障，保護您的冒險之旅。"
+    },
+    "business": {
+      "title": "商業保險",
+      "description": "為企業提供全面的保障，包括一般責任險、專業責任險、財產保險和工傷賠償。"
+    }
+  },
+  "calculator": {
+    "title": "獲取即時報價",
+    "description": "使用我們易於使用的工具，在幾秒鐘內計算您的個人化保險費。",
+    "age": "您的年齡",
+    "insuranceType": "保險類型",
+    "health": "健康保險",
+    "auto": "汽車保險",
+    "home": "房屋保險",
+    "coverageLevel": "保險等級",
+    "basic": "基本保險",
+    "premium": "高級保險",
+    "calculate": "計算我的報價",
+    "resultTitle": "您預估的月保費",
+    "resultDisclaimer": "這只是一個估算。實際價格可能會因其他因素而有所不同。"
+  },
+  "testimonials": {
+    "title": "客戶評價",
+    "subtitle": "不要只聽我們說，聽聽我們滿意客戶的回饋。"
+  },
+  "pages": {
+    "home": "首頁",
+    "products": "產品",
+    "about": "關於我們",
+    "contact": "聯絡我們"
+  },
+  "about": {
+    "title": "關於Insuremo",
+    "subtitle": "我們的使命是讓保險變得簡單、透明且人人都能負擔得起。自2014年成立以來，我們一直在幫助個人和企業保護他們最重要的東西。",
+    "stats": {
+      "years": {
+        "value": "10+",
+        "label": "年經驗"
+      },
+      "customers": {
+        "value": "50K+",
+        "label": "滿意客戶"
+      },
+      "satisfaction": {
+        "value": "98%",
+        "label": "理賠滿意度"
+      },
+      "support": {
+        "value": "24/7",
+        "label": "全天候支援"
+      }
+    },
+    "story": {
+      "title": "我們的故事",
+      "content1": "Insuremo由一群對傳統保險行業複雜性和缺乏透明度感到挫折的保險專業人士創立。我們相信一定有更好的方式。",
+      "content2": "從只有三名員工的小辦公室開始，我們已發展成為擁有150多名專業人員的團隊，為全國各地的客戶提供服務。我們對創新和客戶服務的承諾使我們獲得了頂級保險科技公司的認可。",
+      "content3": "如今，我們繼續突破界限，利用人工智慧驅動的承保、即時理賠處理以及根據客戶需求變化而調整的個人化保單推薦。"
+    },
+    "values": {
+      "title": "我們的價值觀",
+      "subtitle": "這些原則指導著我們在Insuremo所做的一切",
+      "transparency": {
+        "title": "透明度",
+        "description": "我們相信在保障範圍、定價和流程方面進行清晰、誠實的溝通，沒有隱藏費用或條款。"
+      },
+      "innovation": {
+        "title": "創新",
+        "description": "利用技術簡化保險流程，提供更快、更準確的服務。"
+      },
+      "customerFocus": {
+        "title": "客戶導向",
+        "description": "將客戶放在我們所做一切的中心，提供個人化的服務和支援。"
+      },
+      "integrity": {
+        "title": "誠信",
+        "description": "以最高的道德標準營運，尊重和公平地對待我們的客戶。"
+      }
+    },
+    "team": {
+      "title": "領導團隊",
+      "subtitle": "認識推動Insuremo創新的人們",
+      "alex": {
+        "name": "亞歷克斯·約翰遜",
+        "title": "執行長兼創始人",
+        "bio": "前大型保險公司副總裁，擁有15年以上變革保險營運的經驗"
+      },
+      "maria": {
+        "name": "瑪麗亞·加西亞",
+        "title": "首席技術官",
+        "bio": "專注於風險評估AI和機器學習應用的技術創新者"
+      },
+      "david": {
+        "name": "大衛·金",
+        "title": "客戶體驗主管",
+        "bio": "專注於簡化保險流程和提高滿意度的客戶倡導者"
+      }
+    }
+  },
+  "contact": {
+    "title": "聯絡我們",
+    "subtitle": "對我們的保險產品有疑問或需要保單協助嗎？我們的團隊隨時為您提供幫助。請透過以下任何管道與我們聯繫。",
+    "getInTouch": "取得聯繫",
+    "officeAddress": {
+      "title": "辦公地址",
+      "content": "紐約市保險街123號，10001"
+    },
+    "phoneNumber": {
+      "title": "電話號碼",
+      "content": "+1 (555) 123-4567\n週一至週五，上午9:00 - 下午6:00 EST"
+    },
+    "emailAddress": {
+      "title": "電子郵件地址",
+      "content": "support@insuremo.com\nquotes@insuremo.com"
+    },
+    "followUs": "關注我們",
+    "sendMessage": "發送訊息給我們",
+    "fullName": "全名",
+    "emailAddressForm": "電子郵件地址",
+    "subject": "主題",
+    "message": "訊息",
+    "messagePlaceholder": "請提供有關您詢問的詳細資訊...",
+    "sendButton": "發送訊息",
+    "thankYou": "感謝您的留言！我們會盡快回覆您。",
+    "faq": {
+      "title": "常見問題",
+      "quote": {
+        "question": "我多久能獲得報價？",
+        "answer": "您可以在幾分鐘內線上獲得即時報價。對於更複雜的保單，我們將在24小時內與您聯繫並提供詳細方案。"
+      },
+      "apply": {
+        "question": "申請需要什麼資訊？",
+        "answer": "基本資訊包括您的個人詳情、所需的保險類型以及被保險資產的一些資訊（車輛、房屋等）。我們將逐步引導您完成整個過程。"
+      },
+      "claim": {
+        "question": "如何提出理賠？",
+        "answer": "您可以透過我們的客戶門戶線上提交理賠，或致電我們的24/7理賠熱線1-800-CLAIMS-NOW。我們的團隊將全程指導您完成理賠過程。"
+      }
+    }
+  }
+}
